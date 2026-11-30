@@ -2,7 +2,7 @@
 title: Unsere neue Homepage ist online
 date: 2026-11-08T09:00:00
 abteilung: Hauptverein
-aufmacher: true
+aufmacher: false
 cover: /uploads/beitraege/neue-homepage.webp
 ---
 
