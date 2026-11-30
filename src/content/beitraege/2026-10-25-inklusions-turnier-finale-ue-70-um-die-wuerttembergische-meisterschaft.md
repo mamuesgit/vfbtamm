@@ -2,7 +2,7 @@
 title: Inklusions-Turnier, Finale Ü-70 um die Württembergische Meisterschaft.
 date: 2026-10-25T20:10:30
 abteilung: Hauptverein
-aufmacher: true
+aufmacher: false
 cover: /uploads/2026/10/wuerttemb.-meister-ue70.webp
 gallery:
   - /uploads/2026/10/wimpel-uebergabe.webp
