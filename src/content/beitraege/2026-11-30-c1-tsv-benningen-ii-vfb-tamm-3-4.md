@@ -1,5 +1,5 @@
 ---
-title: 'C1: TSV Benningen II - VFB Tamm 3:4'
+title: 'C1-Junioren: TSV Benningen II - VFB Tamm 3:4'
 date: 2026-11-30T20:37:00
 abteilung: Fußball
 veroeffentlicht: true
