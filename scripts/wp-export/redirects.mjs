@@ -98,13 +98,20 @@ const posts = await readJson('posts.json');
 const KATEGORIE_PSG = 12;
 const vergeben = new Set();
 let anzahlBeitraege = 0;
+let ohneSeite = 0;
 for (const post of posts) {
   const alt = new URL(post.link).pathname;
   if (post.categories.includes(KATEGORIE_PSG)) {
     hinzu(alt, '/hauptverein/');
     continue;
   }
-  hinzu(alt, `/beitraege/${beitragsDateiname(post, vergeben)}/`);
+  const ziel = `/beitraege/${beitragsDateiname(post, vergeben)}/`;
+  // Nicht veröffentlichte (oder gelöschte) Beiträge haben keine Seite: keine Weiterleitung, alte Adresse → 404
+  if (!zielExistiert(ziel)) {
+    ohneSeite++;
+    continue;
+  }
+  hinzu(alt, ziel);
   anzahlBeitraege++;
 }
 
@@ -136,7 +143,8 @@ const zeilen = [
 ];
 await writeFile(new URL('public/_redirects', ROOT), zeilen.join('\n'));
 console.log(
-  `${regeln.size} statische Regeln (${anzahlBeitraege} Beiträge, ${Object.keys(SEITEN).length} Seiten, ${anzahlBilder} Bilder, PSG → Hauptverein), ${DYNAMISCH.length} dynamische.`,
+  `${regeln.size} statische Regeln (${anzahlBeitraege} Beiträge, ${Object.keys(SEITEN).length} Seiten, ${anzahlBilder} Bilder, PSG → Hauptverein), ${DYNAMISCH.length} dynamische` +
+    (ohneSeite ? `; ${ohneSeite} Beiträge ohne Seite (nicht veröffentlicht/gelöscht) übersprungen.` : '.'),
 );
 if (regeln.size > 2000 || DYNAMISCH.length > 100) {
   console.error('Zu viele Regeln für Cloudflare (max. 2000 statisch / 100 dynamisch)!');

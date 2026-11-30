@@ -37,6 +37,8 @@ const beitraege = defineCollection({
     cover: bildpfad.optional(),
     // Auf der Startseite oben als Aufmacher zeigen (es erscheint der neueste markierte Beitrag)
     aufmacher: z.boolean().default(false),
+    // false = Beitrag bleibt gespeichert, erscheint aber nirgends auf der Website (keine eigene Seite, in keiner Liste)
+    veroeffentlicht: z.boolean().default(true),
     gallery: z.array(bildpfad).optional(),
   }),
 });

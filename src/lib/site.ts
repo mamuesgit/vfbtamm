@@ -30,9 +30,12 @@ export const mannschaftUrl = (m: Mannschaft) => `/${ABTEILUNG_SLUG[m.data.abteil
 
 // ---------- Daten ----------
 
-/** Alle Beiträge, neueste zuerst (optional nur eine Abteilung) */
+/** Alle veröffentlichten Beiträge, neueste zuerst (optional nur eine Abteilung) */
 export async function beitraege(abteilung?: Abteilung) {
-  const alle = await getCollection('beitraege', (b) => !abteilung || b.data.abteilung === abteilung);
+  const alle = await getCollection(
+    'beitraege',
+    (b) => b.data.veroeffentlicht && (!abteilung || b.data.abteilung === abteilung),
+  );
   return alle.sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 }
 

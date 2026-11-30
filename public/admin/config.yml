@@ -79,6 +79,7 @@ collections:
         - { name: fussball, label: Fußball, field: abteilung, eq: Fußball }
         - { name: freizeitsport, label: Freizeitsport, field: abteilung, eq: Freizeitsport }
         - { name: tischtennis, label: Tischtennis, field: abteilung, eq: Tischtennis }
+        - { name: nicht-veroeffentlicht, label: Nicht veröffentlicht, field: veroeffentlicht, eq: false }
     fields:
       - name: title
         label: Titel
@@ -96,6 +97,12 @@ collections:
         widget: select
         options: [Hauptverein, Fußball, Freizeitsport, Tischtennis]
         hint: Bestimmt, auf welcher Seite und in welchem Block der Startseite der Beitrag erscheint.
+      - name: veroeffentlicht
+        label: Veröffentlicht
+        widget: boolean
+        default: true
+        required: false
+        hint: Häkchen entfernen, um den Beitrag von der Website zu nehmen, ohne ihn zu löschen. Er bleibt hier gespeichert und kann jederzeit wieder veröffentlicht werden.
       - name: aufmacher
         label: Auf der Startseite hervorheben
         widget: boolean

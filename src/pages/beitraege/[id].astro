@@ -13,7 +13,8 @@ import {
 } from '../../lib/site';
 
 export async function getStaticPaths() {
-  const alle = await getCollection('beitraege');
+  // Nicht veröffentlichte Beiträge bekommen keine eigene Seite
+  const alle = await getCollection('beitraege', (b) => b.data.veroeffentlicht);
   return alle.map((beitrag) => ({ params: { id: beitrag.id }, props: { beitrag } }));
 }
 

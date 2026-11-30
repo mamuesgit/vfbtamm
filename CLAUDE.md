@@ -38,7 +38,7 @@ https://www.vfbtamm.de online; die alte WordPress-Seite ist nur noch unter https
 - **Bilder bleiben im Git-Repo.** Optimierung beim Upload durch Sveltia (WebP, max. ca. 1600 px Breite).
   Astro soll Bilder nicht aufwendig beim Build verarbeiten (Build-Zeit), Bilder werden direkt ausgeliefert.
 - **Autoren (max. 3 Personen inkl. Admin)** dürfen im CMS nur Beiträge und Veranstaltungen bearbeiten. Beitrags-Felder:
-  Titel, Datum, Abteilung (Pflicht, Dropdown), „Auf der Startseite hervorheben“ (Aufmacher), Titelbild,
+  Titel, Datum, Abteilung (Pflicht, Dropdown), „Veröffentlicht“, „Auf der Startseite hervorheben“ (Aufmacher), Titelbild,
   Bildergalerie, Text (Markdown, Toolbar auf Basics reduziert: fett, kursiv, Link, Liste).
 - **Mannschaften, Trainer, Trainingszeiten, Sponsoren, Vorstand** sind NICHT im CMS sichtbar.
   Sie werden als Datendateien im Repo gepflegt (vom Admin, ändern sich ca. einmal pro Saison).
@@ -64,7 +64,10 @@ https://www.vfbtamm.de online; die alte WordPress-Seite ist nur noch unter https
 
 ## Datenmodell (Astro Content Collections)
 
-- `beitraege`: title, date, abteilung, aufmacher (bool, Standard false), cover?, gallery[]?, body
+- `beitraege`: title, date, abteilung, aufmacher (bool, Standard false), veroeffentlicht (bool, Standard true),
+  cover?, gallery[]?, body. `veroeffentlicht: false` (CMS: Häkchen „Veröffentlicht“ entfernen) nimmt den Beitrag ganz von der
+  Website (keine eigene Seite, in keiner Liste/Startseite), ohne ihn zu löschen. Beiträge immer über `beitraege()` aus
+  `src/lib/site.ts` laden – dort wird gefiltert. CMS-Filter „Nicht veröffentlicht“ zeigt alle versteckten.
 - `mannschaften`: name, abteilung, gruppe (z. B. Aktive/Jugend/Erwachsene), reihenfolge?,
   jahrgang?, teamfoto?, personen[] (rolle als Freitext, name, foto?, telefon?, email?),
   trainingszeiten[] (tag, von, bis?, ort?, hinweis?), beschreibung? (Markdown),
