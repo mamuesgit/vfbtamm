@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<title>Anleitung Redaktion – VfB Tamm 1920 e.V.</title>
+<style>
+  @font-face {
+    font-family: 'Archivo';
+    src: url('FONT_ARCHIVO') format('woff2-variations');
+    font-weight: 100 900;
+    font-stretch: 62% 125%;
+  }
+  @page { size: A4; margin: 18mm 18mm 20mm; }
+  @page :first { margin: 0; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-family: 'Archivo', Arial, sans-serif; font-size: 10.5pt; line-height: 1.5; color: #000; margin: 0; }
+  h1, h2, h3 { font-stretch: 125%; font-weight: 800; line-height: 1.1; letter-spacing: -0.01em; }
+  h2 { font-size: 17pt; margin: 0 0 4mm; padding-top: 2mm; border-top: 1.2mm solid #000; padding-top: 3mm; }
+  h3 { font-size: 12pt; margin: 6mm 0 2mm; break-after: avoid; }
+  p { margin: 0 0 2.5mm; }
+  ul, ol { margin: 0 0 3mm; padding-left: 5.5mm; }
+  li { margin-bottom: 1mm; }
+  strong { font-weight: 700; }
+  .kapitel { break-before: page; }
+  .weiter { margin-top: 6mm; }
+  .zwei { break-inside: avoid; }
+  .bild { margin: 3mm 0 4mm; break-inside: avoid; }
+  .bild img { display: block; max-width: 100%; border: 0.3mm solid #b9bdb9; border-radius: 1mm; }
+  .bild figcaption { font-size: 9pt; color: #4a4e4a; margin-top: 1.5mm; }
+  .bild.schmal img { max-width: 120mm; }
+  .bild.mittel img { max-width: 150mm; }
+  .zwei { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: start; }
+  .zwei .bild { margin-top: 0; }
+  .tipp { background: #eef0ee; border-left: 1.2mm solid #000; padding: 3mm 4mm; margin: 3mm 0 4mm; break-inside: avoid; }
+  .tipp p:last-child, .tipp ul:last-child { margin-bottom: 0; }
+  .tipp strong:first-child { display: block; margin-bottom: 1mm; }
+  .schritt { display: grid; grid-template-columns: 9mm 1fr; gap: 3mm; margin-bottom: 2.5mm; break-inside: avoid; }
+  .nr { width: 7mm; height: 7mm; border-radius: 50%; background: #000; color: #fff; font-weight: 800; display: grid; place-items: center; font-size: 10pt; }
+  .knopf { display: inline-block; border: 0.3mm solid #000; border-radius: 1mm; padding: 0 1.6mm; font-weight: 700; font-size: 9.5pt; white-space: nowrap; }
+  .knopf.blau { background: #1565c0; border-color: #1565c0; color: #fff; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 10pt; }
+  th, td { text-align: left; vertical-align: top; padding: 1.8mm 2mm 1.8mm 0; border-bottom: 0.3mm solid #d5d8d4; }
+  th { border-bottom: 0.6mm solid #000; }
+  td:first-child { font-weight: 700; width: 46mm; }
+
+  /* Titelseite */
+  .titel { height: 297mm; background: #000; color: #fff; padding: 30mm 22mm 22mm; display: flex; flex-direction: column; }
+  .titel img { width: 46mm; }
+  .titel h1 { font-size: 34pt; margin: 18mm 0 6mm; }
+  .titel .unter { font-size: 14pt; color: #b4b8b4; max-width: 140mm; }
+  .titel .fuss { margin-top: auto; font-size: 10pt; color: #b4b8b4; border-top: 0.3mm solid #444; padding-top: 4mm; }
+  .titel .slogan { font-stretch: 125%; font-weight: 800; font-size: 16pt; color: #fff; margin-bottom: 2mm; }
+
+  .inhalt ol { padding-left: 6mm; }
+  .inhalt li { margin-bottom: 1.6mm; font-size: 11pt; }
+</style>
+</head>
+<body>
+
+<section class="titel">
+  <img src="LOGO_NEGATIV" alt="" />
+  <h1>Beiträge schreiben auf vfbtamm.de</h1>
+  <p class="unter">Eine einfache Anleitung für alle, die Neuigkeiten, Spielberichte und Termine auf unsere Homepage stellen.</p>
+  <div class="fuss">
+    <div class="slogan">vielfältig familiär bewegend</div>
+    VfB Tamm 1920 e.V.<br />Stand: Dezember 2026
+  </div>
+</section>
+
+<section class="kapitel inhalt">
+  <h2>Das Wichtigste in Kürze</h2>
+  <p>Unsere Homepage hat ein eigenes <strong>Redaktionssystem</strong>. Dort kannst du im Internetbrowser – am Computer, Tablet oder Handy – Beiträge schreiben und Termine eintragen. Du musst dafür nichts installieren.</p>
+
+  <table>
+    <tr><th colspan="2">Was du im Redaktionssystem machen kannst</th></tr>
+    <tr><td>Beiträge schreiben</td><td>Neuigkeiten, Spielberichte, Einladungen – mit Titelbild und weiteren Fotos</td></tr>
+    <tr><td>Beiträge ändern</td><td>Tippfehler verbessern, Text ergänzen, Fotos austauschen</td></tr>
+    <tr><td>Beiträge verstecken</td><td>einen Beitrag von der Homepage nehmen, ohne ihn zu löschen</td></tr>
+    <tr><td>Beiträge löschen</td><td>einen Beitrag endgültig entfernen</td></tr>
+    <tr><td>Startseite gestalten</td><td>besondere Beiträge ganz oben auf der Startseite hervorheben</td></tr>
+    <tr><td>Termine pflegen</td><td>Vereinstermine für die Seite „Veranstaltungen“ eintragen</td></tr>
+  </table>
+
+  <div class="tipp">
+    <strong>Was du hier nicht änderst</strong>
+    Mannschaften, Trainer, Trainingszeiten, Vorstand und Sponsoren pflegt der Website-Admin. Wenn sich dort etwas ändert (z. B. ein neuer Trainer oder neue Trainingszeiten), gib ihm einfach Bescheid.
+  </div>
+
+  <div class="tipp">
+    <strong>Keine Angst vor Fehlern</strong>
+    Jede Änderung wird gespeichert und kann wiederhergestellt werden – auch ein versehentlich gelöschter Beitrag. Du kannst also nichts kaputt machen.
+  </div>
+
+  <h3>Inhalt</h3>
+  <ol>
+    <li>Einmalig: Zugang einrichten</li>
+    <li>Anmelden und die Übersicht</li>
+    <li>Einen neuen Beitrag schreiben</li>
+    <li>So erscheint der Beitrag auf der Homepage</li>
+    <li>Beiträge ändern, verstecken oder löschen</li>
+    <li>Termine eintragen</li>
+    <li>Tipps für gute Beiträge</li>
+  </ol>
+</section>
+
+<section class="kapitel">
+  <h2>1. Einmalig: Zugang einrichten</h2>
+  <p>Das Redaktionssystem nutzt zur Anmeldung ein Konto bei <strong>GitHub</strong>. Dort werden die Inhalte unserer Homepage sicher gespeichert. Das Konto ist kostenlos und muss nur einmal eingerichtet werden.</p>
+
+  <div class="schritt"><div class="nr">1</div><div>Lege auf <strong>github.com</strong> ein kostenloses Konto an („Sign up“) – mit deiner E-Mail-Adresse und einem Passwort. Wenn du schon eines hast, kannst du es verwenden.</div></div>
+  <div class="schritt"><div class="nr">2</div><div>Schicke deinen GitHub-Benutzernamen an den Website-Admin. Er schaltet dich für die Redaktion frei.</div></div>
+  <div class="schritt"><div class="nr">3</div><div>Du bekommst von GitHub eine E-Mail mit einer Einladung. Klicke dort auf <strong>„Accept invitation“</strong> (Einladung annehmen). Fertig!</div></div>
+
+  <h2 style="margin-top:10mm">2. Anmelden und die Übersicht</h2>
+  <p>Öffne im Browser die Adresse <strong>www.vfbtamm.de/admin</strong> und klicke auf <span class="knopf blau">Mit GitHub anmelden</span>. Beim ersten Mal fragt GitHub nach deinem Passwort und, ob die VfB-Redaktion dein Konto verwenden darf – das bestätigst du.</p>
+  <figure class="bild schmal"><img src="bilder/01-anmelden.jpg" alt="" /><figcaption>Die Anmeldeseite unter www.vfbtamm.de/admin</figcaption></figure>
+
+  <div class="tipp"><strong>Tipp</strong>Speichere dir die Seite als Lesezeichen. Am Handy kannst du sie auch auf den Startbildschirm legen.</div>
+</section>
+
+<section class="weiter" style="break-before: page; margin-top: 0">
+  <h3 style="margin-top:0">Die Übersicht</h3>
+  <p>Nach der Anmeldung siehst du die Liste aller Beiträge, die neuesten oben.</p>
+  <figure class="bild"><img src="bilder/02-uebersicht.jpg" alt="" /><figcaption>Die Übersicht der Beiträge</figcaption></figure>
+  <ul>
+    <li><strong>Links</strong> wählst du zwischen <strong>Beiträge</strong> und <strong>Termine</strong>.</li>
+    <li><strong>Oben</strong> kannst du nach Beiträgen suchen („Inhalte suchen…“).</li>
+    <li>Mit <span class="knopf blau">Neu</span> legst du einen neuen Beitrag an.</li>
+    <li>Ein <strong>Klick auf einen Beitrag</strong> öffnet ihn zum Bearbeiten.</li>
+    <li>Mit <strong>Filtern</strong> zeigst du nur die Beiträge einer Abteilung – oder alle, die gerade nicht veröffentlicht sind.</li>
+  </ul>
+  <figure class="bild schmal"><img src="bilder/07-filter.jpg" alt="" /><figcaption>Der Filter: nur eine Abteilung oder nur versteckte Beiträge anzeigen</figcaption></figure>
+</section>
+
+<section class="kapitel">
+  <h2>3. Einen neuen Beitrag schreiben</h2>
+  <p>Klicke in der Übersicht auf <span class="knopf blau">Neu</span>. Links füllst du den Beitrag aus, rechts siehst du eine Vorschau. Felder mit Sternchen (*) müssen ausgefüllt werden.</p>
+
+  <div class="zwei">
+    <figure class="bild"><img src="bilder/03-formular-oben.jpg" alt="" /><figcaption>Titel, Datum und Abteilung</figcaption></figure>
+    <div>
+      <h3 style="margin-top:0">Titel</h3>
+      <p>Eine kurze, aussagekräftige Überschrift.</p>
+      <p><strong>Bei Spielberichten</strong> bitte immer so:<br /><em>Mannschaft: Heim – Gast Ergebnis (Halbzeit)</em><br />z. B. „Herren 1: VfB Tamm – TSV Musterstadt 2:1 (1:0)“.</p>
+      <p>Dann erscheint das Ergebnis automatisch in der Ergebnisleiste auf der Startseite.</p>
+      <h3>Datum</h3>
+      <p>Ist schon auf „jetzt“ gesetzt. Nur ändern, wenn der Beitrag ein anderes Datum tragen soll.</p>
+      <h3>Abteilung</h3>
+      <p>Bestimmt, wo der Beitrag erscheint: Hauptverein, Fußball, Freizeitsport oder Tischtennis.</p>
+    </div>
+  </div>
+</section>
+
+<section class="weiter">
+  <div class="zwei">
+    <figure class="bild"><img src="bilder/04-schalter-titelbild.jpg" alt="" /><figcaption>Schalter und Titelbild</figcaption></figure>
+    <div>
+      <h3 style="margin-top:0">Veröffentlicht</h3>
+      <p>Ist eingeschaltet (blau). Der Beitrag ist dann auf der Homepage zu sehen. Ausschalten nur, wenn der Beitrag (noch) nicht erscheinen soll.</p>
+      <h3>Auf der Startseite hervorheben</h3>
+      <p>Nur für <strong>besondere</strong> Beiträge, z. B. ein Fest, ein neues Angebot oder eine wichtige Ankündigung. Diese Beiträge laufen ganz oben auf der Startseite als große Bilder durch.</p>
+      <p>Bitte wieder ausschalten, wenn der Anlass vorbei ist.</p>
+      <h3>Titelbild</h3>
+      <p>Auf <span class="knopf">Durchsuchen</span> klicken und ein Foto auswählen – oder das Foto einfach in das Feld ziehen. Am besten ein Foto im <strong>Querformat</strong>.</p>
+      <p>Große Handyfotos sind kein Problem: Sie werden beim Hochladen automatisch verkleinert.</p>
+    </div>
+  </div>
+</section>
+
+<section class="weiter">
+  <div class="zwei">
+    <figure class="bild"><img src="bilder/05-galerie-text.jpg" alt="" /><figcaption>Bildergalerie und Text</figcaption></figure>
+    <div>
+      <h3 style="margin-top:0">Bildergalerie</h3>
+      <p>Hier kannst du weitere Fotos hochladen – auch mehrere auf einmal. Sie erscheinen unter dem Text als kleine Bilder, die man anklicken kann.</p>
+      <h3>Text</h3>
+      <p>Schreibe deinen Text wie in einem normalen Textprogramm. Über dem Textfeld findest du:</p>
+      <ul>
+        <li><strong>B</strong> – fett (z. B. für eine Zwischenüberschrift)</li>
+        <li><em>I</em> – kursiv</li>
+        <li><strong>Kettensymbol</strong> – Link: Wort markieren, auf das Symbol klicken und die Internetadresse einfügen</li>
+        <li><strong>¶ ▾</strong> – Aufzählung oder nummerierte Liste</li>
+      </ul>
+      <p>Für fett oder kursiv markierst du zuerst die Wörter und klickst dann auf den Knopf.</p>
+    </div>
+  </div>
+  <figure class="bild schmal"><img src="bilder/05b-textstil.jpg" alt="" /><figcaption>Über das Absatz-Symbol (¶) machst du aus Zeilen eine Aufzählung oder nummerierte Liste</figcaption></figure>
+</section>
+
+<section class="weiter">
+  <h3 style="margin-top:0">Speichern = Veröffentlichen</h3>
+  <p>Wenn alles fertig ist, klicke oben rechts auf <span class="knopf blau">Speichern</span>.</p>
+  <figure class="bild"><img src="bilder/03b-kopfzeile.jpg" alt="" /><figcaption>Der Knopf „Speichern“ steht immer oben rechts</figcaption></figure>
+  <p>Unten rechts erscheint kurz <strong>„Eintrag gespeichert.“</strong> und der Beitrag steht oben in der Liste.</p>
+  <figure class="bild"><img src="bilder/06-gespeichert.jpg" alt="" /><figcaption>Nach dem Speichern: der neue Beitrag steht oben in der Liste</figcaption></figure>
+  <div class="tipp"><strong>Wann ist der Beitrag online?</strong>Nach dem Speichern dauert es <strong>etwa 1 bis 2 Minuten</strong>, bis der Beitrag auf der Homepage zu sehen ist. Danach die Homepage einmal neu laden.</div>
+</section>
+
+<section class="kapitel">
+  <h2>4. So erscheint der Beitrag auf der Homepage</h2>
+  <p>Neue Beiträge erscheinen auf der <strong>Startseite</strong> in der Spalte ihrer Abteilung und auf der Seite der Abteilung (z. B. Fußball → Beiträge). Spielberichte mit Ergebnis im Titel erscheinen zusätzlich in der Leiste „Spielberichte“. Hervorgehobene Beiträge laufen ganz oben durch.</p>
+  <figure class="bild"><img src="bilder/10-website-start.jpg" alt="" /><figcaption>Die Startseite: oben die hervorgehobenen Beiträge, darunter die Spielberichte</figcaption></figure>
+  <figure class="bild"><img src="bilder/11-website-beitrag.jpg" alt="" /><figcaption>Ein Beitrag auf der Homepage – mit Titelbild, Text und Galerie</figcaption></figure>
+</section>
+
+<section class="kapitel">
+  <h2>5. Beiträge ändern, verstecken oder löschen</h2>
+  <h3>Ändern</h3>
+  <p>Klicke in der Übersicht auf den Beitrag, ändere was nötig ist und klicke auf <span class="knopf blau">Speichern</span>. Über <strong>„Auf der Live-Website ansehen“</strong> oben rechts kannst du den Beitrag direkt auf der Homepage öffnen.</p>
+  <div class="zwei">
+    <figure class="bild"><img src="bilder/08-bearbeiten.jpg" alt="" /><figcaption>Ein bestehender Beitrag zum Bearbeiten</figcaption></figure>
+    <div>
+      <h3 style="margin-top:0">Verstecken</h3>
+      <p>Schalter <strong>„Veröffentlicht“</strong> ausschalten und speichern. Der Beitrag verschwindet von der Homepage, bleibt aber im Redaktionssystem erhalten. Zum Wiederherstellen einfach wieder einschalten.</p>
+      <p>Alle versteckten Beiträge findest du über <strong>Filtern → Nicht veröffentlicht</strong>.</p>
+      <h3>Löschen</h3>
+      <p>Im geöffneten Beitrag oben rechts auf die <strong>drei Punkte ⋮</strong> klicken und <strong>„Löschen“</strong> wählen. Im Zweifel lieber verstecken statt löschen.</p>
+      <figure class="bild"><img src="bilder/08b-menue.jpg" alt="" style="max-width:70mm" /><figcaption>Das Menü hinter den drei Punkten</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="kapitel">
+  <h2>6. Termine eintragen</h2>
+  <p>Die Vereinstermine erscheinen auf der Seite <strong>Hauptverein → Veranstaltungen</strong> und als „Nächste Termine“ auf der Hauptverein-Seite. Vergangene Termine werden automatisch grau angezeigt.</p>
+  <div class="zwei">
+    <figure class="bild"><img src="bilder/09b-termin-neu.jpg" alt="" /><figcaption>Ein neuer Termin wird eingetragen</figcaption></figure>
+    <div>
+      <div class="schritt"><div class="nr">1</div><div>Links auf <strong>Termine</strong> klicken und <strong>„Veranstaltungen – Verein“</strong> öffnen.</div></div>
+      <div class="schritt"><div class="nr">2</div><div>Auf <span class="knopf">+ Termin hinzufügen</span> klicken. Oben erscheint ein leerer Termin.</div></div>
+      <div class="schritt"><div class="nr">3</div><div><strong>Datum</strong> wählen. Bei mehrtägigen Terminen zusätzlich <strong>„Bis“</strong> ausfüllen, sonst leer lassen.</div></div>
+      <div class="schritt"><div class="nr">4</div><div><strong>Titel</strong> eintragen, gern mit Uhrzeit und Ort, z. B. „Jahreshauptversammlung im Vereinsheim ab 19:30 Uhr“.</div></div>
+      <div class="schritt"><div class="nr">5</div><div>Oben rechts auf <span class="knopf blau">Speichern</span> klicken.</div></div>
+      <p style="margin-top:3mm">Die Reihenfolge in der Liste ist egal – die Homepage sortiert die Termine selbst nach Datum. Einen Termin ändern: aufklappen (›) und bearbeiten. Löschen: auf das ✕ des Termins klicken.</p>
+    </div>
+  </div>
+</section>
+
+<section class="kapitel">
+  <h2>7. Tipps für gute Beiträge</h2>
+  <ul>
+    <li><strong>Ein Foto sagt mehr als tausend Worte:</strong> Beiträge mit Titelbild werden deutlich häufiger angeklickt. Querformat sieht am besten aus.</li>
+    <li><strong>Spielberichte:</strong> Titel immer nach dem Muster „Mannschaft: Heim – Gast 2:1 (1:0)“, dann erscheint das Ergebnis in der Ergebnisleiste.</li>
+    <li><strong>Kurz und knapp:</strong> Die wichtigsten Infos in den ersten Satz. Zwischenüberschriften fett setzen.</li>
+    <li><strong>Links:</strong> die komplette Internetadresse einfügen, z. B. https://www.fussball.de/…</li>
+    <li><strong>Fotos von Personen:</strong> Nur Fotos verwenden, mit deren Veröffentlichung die abgebildeten Personen einverstanden sind – bei Kindern und Jugendlichen die Eltern.</li>
+    <li><strong>Startseite hervorheben</strong> sparsam einsetzen und nach dem Anlass wieder ausschalten.</li>
+    <li><strong>Tippfehler entdeckt?</strong> Beitrag öffnen, korrigieren, speichern – fertig.</li>
+  </ul>
+
+  <div class="tipp" style="margin-top:8mm">
+    <strong>Fragen oder Probleme?</strong>
+    Wende dich an den Website-Admin des Vereins. Funktioniert die Anmeldung nicht, liegt es meistens daran, dass die Einladung von GitHub noch nicht angenommen wurde (siehe Kapitel 1).
+  </div>
+</section>
+
+</body>
+</html>

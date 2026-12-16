@@ -154,6 +154,13 @@ Alle Mannschaftsseiten nutzen ein einziges Template (Teamfoto, Trainer/Betreuer,
 - Das CMS selbst lädt im Redaktionsbereich Schriften (jsDelivr), Sprachdateien (unpkg) und eine
   GitHub-Statusmeldung – nur für Autoren, in der Datenschutzerklärung (Abschnitt 9) genannt.
 
+- **Anleitung für Autoren:** `docs/Anleitung-Redaktion.pdf` (Quelle: `docs/anleitung-quelle/anleitung.html` +
+  `bilder/`). Screenshots entstehen ohne GitHub-Login im Sveltia-Modus „Mit lokalem Repository arbeiten“: Playwright
+  ersetzt `showDirectoryPicker` durch den Browser-Speicher (OPFS), füllt ihn mit einer Kopie der neuesten Beiträge und
+  leitet unpkg/jsDelivr (Sprachdatei, Schriften) auf lokale Dateien um (`werkzeug/`, Pfade dort ggf. anpassen;
+  Schriften: npm-Pakete `@fontsource-variable/material-symbols-outlined` und `@fontsource-variable/source-sans-3`).
+  PDF mit `werkzeug/pdf.cjs` (Chromium-Druck). Nach größeren CMS-Änderungen neu erzeugen.
+
 ## Weiterleitungen und Nachbearbeitung (Schritt 6)
 
 - `public/_redirects` (Cloudflare, 301): alte WordPress-Adressen → neue Seiten. Erzeugt mit
