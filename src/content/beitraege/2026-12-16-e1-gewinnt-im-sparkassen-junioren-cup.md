@@ -3,7 +3,7 @@ title: E1 gewinnt im Sparkassen-Junioren-Cup
 date: 2026-12-16T23:56:00
 abteilung: Fußball
 veroeffentlicht: true
-aufmacher: false
+aufmacher: true
 cover: /uploads/beitraege/56096.webp
 ---
 
